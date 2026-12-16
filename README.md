@@ -1,3 +1,4 @@
 
 # hello-github
-- this is a sample change for repository 
+- this is a sample change
+- hello world
